@@ -10,7 +10,7 @@
 
 Fine-tune your FluentCart shop with a focused add-on: guide orders with Cart Rules, explain products with Product Notes, review store setup and pause purchases with Catalog Mode. Each module is optional and configured separately for each website.
 
-Version **1.0.0** · WordPress **7.1.2+** · PHP **8.2+** · FluentCart **1.7.0+**
+Version **1.0.1** · WordPress **7.1.2+** · PHP **8.2+** · FluentCart **1.7.0+**
 
 [User guide](Documentation) · [FAQ](FAQ-by-topic)
 
@@ -101,6 +101,10 @@ Settings are separate per website. FluentCart 1.7.0, 2.2.0 and 2.3.0 have an ups
 <a id="changelog"></a>
 
 ## Changelog
+
+### 1.0.1 · 2026-11-09
+
+- **Fixed:** Updated deckerweb Library to 1.3.0 and Updater to 2.4.0: normal updates are independent of the catalog, with bounded downloads and stricter package checks.
 
 ### 1.0.0
 

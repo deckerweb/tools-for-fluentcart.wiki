@@ -10,7 +10,7 @@
 
 Ein gezieltes Add-on für deinen FluentCart-Shop: Bestellungen mit Warenkorb-Regeln steuern, Produkte verständlich erklären, die Shopeinrichtung prüfen und Käufe bei Bedarf mit dem Katalogmodus pausieren. Jedes Modul ist optional und wird pro Website eingerichtet.
 
-Version **1.0.0** · WordPress **7.1.2+** · PHP **8.2+** · FluentCart **1.7.0+**
+Version **1.0.1** · WordPress **7.1.2+** · PHP **8.2+** · FluentCart **1.7.0+**
 
 [Anleitung](Dokumentation) · [FAQ](Fragen-nach-Themen)
 
@@ -101,6 +101,10 @@ Die Einstellungen gelten getrennt je Website. FluentCart 1.7.0, 2.2.0 und 2.3.0 
 <a id="changelog"></a>
 
 ## Änderungsverlauf
+
+### 1.0.1 · 2026-11-09
+
+- **Behoben:** deckerweb Library auf 1.3.0 und Updater auf 2.4.0 aktualisiert: normale Updates unabhängig vom Katalog, begrenzte Downloads und strengere Paketprüfung.
 
 ### 1.0.0
 
